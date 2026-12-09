@@ -1,10 +1,8 @@
 name: Build and Release App
 
+# Retired experiment. Live Android/Windows shells are built by build-apps.yml.
 on:
-  push:
-    tags:
-      - 'v*'
-  workflow_dispatch: {}
+  workflow_dispatch:
 
 jobs:
   build:
