@@ -1,9 +1,8 @@
 name: Build and Release Electron App
 
+# Retired experiment. Live Android/Windows shells are built by build-apps.yml.
 on:
-  push:
-    tags:
-      - 'v*'  # Trigger on version tag (e.g., v1.0.0)
+  workflow_dispatch:
 
 jobs:
   build:
